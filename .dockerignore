@@ -1,0 +1,13 @@
+.env
+*.session
+*.session-journal
+database_users/
+database_channels/
+database_products/
+config_data.json
+self_debug.log
+__pycache__/
+*.pyc
+data/
+.git
+README.md

@@ -1,0 +1,7 @@
+Telethon>=1.45,<2
+aiohttp>=3.10,<4
+Pillow>=10.4,<13
+pytz
+requests
+google-genai
+Ephoto360==0.1.1
